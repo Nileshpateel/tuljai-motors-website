@@ -8,7 +8,7 @@ window.CONFIG = {
   HOURS: "सोमवार ते शुक्रवार, सकाळी १० ते सायं. ६",
   OWNER_NAME: "Shiva Ingale",
   OWNER_EXPERIENCE: "३० वर्षांचा अनुभव",
-  OWNER_PHOTO: "assets/images/owner.jpg",         // खरा फोटो याच नावाने ठेवा
+  OWNER_PHOTO: "assets/images/owner.png",         // खरा फोटो याच नावाने ठेवा
   AGENCY_NAME: "ShivShambhu Technologies",
   AGENCY_URL: "",                                 // एजन्सी वेबसाइट URL (रिकामे = लिंक नाही)
   DEMO_MODE: true,
