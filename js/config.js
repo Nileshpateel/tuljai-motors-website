@@ -8,7 +8,7 @@ window.CONFIG = {
   HOURS: "वेळ येथे लिहा (उदा. सकाळी १० ते सायं. ६)",
   OWNER_NAME: "मालकाचे नाव",
   OWNER_EXPERIENCE: "अनुभव येथे लिहा",
-  OWNER_PHOTO: "assets/images/owner.jpg",         // खरा फोटो याच नावाने ठेवा
+  OWNER_PHOTO: "assets/images/owner.png",         // खरा फोटो याच नावाने ठेवा
   AGENCY_NAME: "ShivShambhu Technologies",
   AGENCY_URL: "",                                 // एजन्सी वेबसाइट URL (रिकामे = लिंक नाही)
   DEMO_MODE: true,
